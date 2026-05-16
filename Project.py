@@ -1,8 +1,10 @@
-print("hello_world")
 a=4
 b=6
 c=a+b
 print(c)
+if c==10:
+    print("Successful")
+
 
 
 
